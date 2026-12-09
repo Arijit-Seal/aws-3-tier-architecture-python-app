@@ -69,12 +69,12 @@ A production-grade, highly available **Three-Tier Web Application** deployed on 
 
 | Subnet Name | Tier | Availability Zone | IPv4 CIDR | Usable IPs | Route Table |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `three-tier-public-subnet-az-a` | Web / Public ALB | `ap-southeast-2a` | `10.0.0.0/23` | 507 | `three-tier-public-rt` (`0.0.0.0/0` → IGW) |
-| `three-tier-app-subnet-az-a` | Application / Internal ALB | `ap-southeast-2a` | `10.0.2.0/23` | 507 | `three-tier-private-app-rt` (`0.0.0.0/0` → NAT) |
-| `three-tier-db-subnet-az-a` | DB Subnet Group | `ap-southeast-2a` | `10.0.4.0/23` | 507 | `three-tier-private-db-rt` (Local VPC only) |
-| `three-tier-public-subnet-az-b` | Web / Public ALB | `ap-southeast-2b` | `10.0.6.0/23` | 507 | `three-tier-public-rt` (`0.0.0.0/0` → IGW) |
-| `three-tier-app-subnet-az-b` | Application / Internal ALB | `ap-southeast-2b` | `10.0.8.0/23` | 507 | `three-tier-private-app-rt` (`0.0.0.0/0` → NAT) |
-| `three-tier-db-subnet-az-b` | DB Subnet Group (Single-AZ RDS `database-1`) | `ap-southeast-2b` | `10.0.10.0/23` | 507 | `three-tier-private-db-rt` (Local VPC only) |
+| `public-subnet-web-a` | Web / Public ALB | `ap-southeast-2a` | `10.0.0.0/23` | 507 | `three-tier-public-rt` (`0.0.0.0/0` → IGW) |
+| `app-subnet-a` | Application / Internal ALB | `ap-southeast-2a` | `10.0.2.0/23` | 507 | `three-tier-private-app-rt` (`0.0.0.0/0` → NAT) |
+| `db-subnet-a` | DB Subnet Group | `ap-southeast-2a` | `10.0.4.0/23` | 507 | `three-tier-private-db-rt` (Local VPC only) |
+| `public-subnet-web-b` | Web / Public ALB | `ap-southeast-2b` | `10.0.6.0/23` | 507 | `three-tier-public-rt` (`0.0.0.0/0` → IGW) |
+| `app-subnet-b` | Application / Internal ALB | `ap-southeast-2b` | `10.0.8.0/23` | 507 | `three-tier-private-app-rt` (`0.0.0.0/0` → NAT) |
+| `db-subnet-b` | DB Subnet Group (Single-AZ RDS `database-1`) | `ap-southeast-2b` | `10.0.10.0/23` | 507 | `three-tier-private-db-rt` (Local VPC only) |
 
 ---
 

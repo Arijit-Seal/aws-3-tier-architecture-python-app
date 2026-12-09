@@ -120,7 +120,12 @@ aws-3-tier-architecture-python-app/
 │   └── index.html
 ├── infrastructure/
 │   └── nginx.conf
-└── scripts/
+├── scripts/
+└── extras/
+    ├── App.md
+    ├── DB.md
+    └── proxy.md
+
 ```
 
 ---
